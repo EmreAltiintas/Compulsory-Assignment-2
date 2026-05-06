@@ -1,0 +1,109 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\PITA\\Downloads\\Compulsory-Assignment-2-main\\Compulsory-Assignment-2-main\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{18386C75-55F3-04DF-9808-9F82FD0C358F}|AI Research Agent\\AI Research Agent.csproj|c:\\users\\pita\\downloads\\compulsory-assignment-2-main\\compulsory-assignment-2-main\\ai research agent\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18386C75-55F3-04DF-9808-9F82FD0C358F}|AI Research Agent\\AI Research Agent.csproj|solutionrelative:ai research agent\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18386C75-55F3-04DF-9808-9F82FD0C358F}|AI Research Agent\\AI Research Agent.csproj|c:\\users\\pita\\downloads\\compulsory-assignment-2-main\\compulsory-assignment-2-main\\ai research agent\\constraints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18386C75-55F3-04DF-9808-9F82FD0C358F}|AI Research Agent\\AI Research Agent.csproj|solutionrelative:ai research agent\\constraints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18386C75-55F3-04DF-9808-9F82FD0C358F}|AI Research Agent\\AI Research Agent.csproj|c:\\users\\pita\\downloads\\compulsory-assignment-2-main\\compulsory-assignment-2-main\\ai research agent\\researchagent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18386C75-55F3-04DF-9808-9F82FD0C358F}|AI Research Agent\\AI Research Agent.csproj|solutionrelative:ai research agent\\researchagent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18386C75-55F3-04DF-9808-9F82FD0C358F}|AI Research Agent\\AI Research Agent.csproj|c:\\users\\pita\\downloads\\compulsory-assignment-2-main\\compulsory-assignment-2-main\\ai research agent\\openalextool.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18386C75-55F3-04DF-9808-9F82FD0C358F}|AI Research Agent\\AI Research Agent.csproj|solutionrelative:ai research agent\\openalextool.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18386C75-55F3-04DF-9808-9F82FD0C358F}|AI Research Agent\\AI Research Agent.csproj|c:\\users\\pita\\downloads\\compulsory-assignment-2-main\\compulsory-assignment-2-main\\ai research agent\\paper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18386C75-55F3-04DF-9808-9F82FD0C358F}|AI Research Agent\\AI Research Agent.csproj|solutionrelative:ai research agent\\paper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Paper.cs",
+              "DocumentMoniker": "C:\\Users\\PITA\\Downloads\\Compulsory-Assignment-2-main\\Compulsory-Assignment-2-main\\AI Research Agent\\Paper.cs",
+              "RelativeDocumentMoniker": "AI Research Agent\\Paper.cs",
+              "ToolTip": "C:\\Users\\PITA\\Downloads\\Compulsory-Assignment-2-main\\Compulsory-Assignment-2-main\\AI Research Agent\\Paper.cs",
+              "RelativeToolTip": "AI Research Agent\\Paper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T10:46:05.583Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OpenAlexTool.cs",
+              "DocumentMoniker": "C:\\Users\\PITA\\Downloads\\Compulsory-Assignment-2-main\\Compulsory-Assignment-2-main\\AI Research Agent\\OpenAlexTool.cs",
+              "RelativeDocumentMoniker": "AI Research Agent\\OpenAlexTool.cs",
+              "ToolTip": "C:\\Users\\PITA\\Downloads\\Compulsory-Assignment-2-main\\Compulsory-Assignment-2-main\\AI Research Agent\\OpenAlexTool.cs",
+              "RelativeToolTip": "AI Research Agent\\OpenAlexTool.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T10:23:40.021Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ResearchAgent.cs",
+              "DocumentMoniker": "C:\\Users\\PITA\\Downloads\\Compulsory-Assignment-2-main\\Compulsory-Assignment-2-main\\AI Research Agent\\ResearchAgent.cs",
+              "RelativeDocumentMoniker": "AI Research Agent\\ResearchAgent.cs",
+              "ToolTip": "C:\\Users\\PITA\\Downloads\\Compulsory-Assignment-2-main\\Compulsory-Assignment-2-main\\AI Research Agent\\ResearchAgent.cs",
+              "RelativeToolTip": "AI Research Agent\\ResearchAgent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T10:26:35.342Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Constraints.cs",
+              "DocumentMoniker": "C:\\Users\\PITA\\Downloads\\Compulsory-Assignment-2-main\\Compulsory-Assignment-2-main\\AI Research Agent\\Constraints.cs",
+              "RelativeDocumentMoniker": "AI Research Agent\\Constraints.cs",
+              "ToolTip": "C:\\Users\\PITA\\Downloads\\Compulsory-Assignment-2-main\\Compulsory-Assignment-2-main\\AI Research Agent\\Constraints.cs",
+              "RelativeToolTip": "AI Research Agent\\Constraints.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T10:33:04.661Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\PITA\\Downloads\\Compulsory-Assignment-2-main\\Compulsory-Assignment-2-main\\AI Research Agent\\Program.cs",
+              "RelativeDocumentMoniker": "AI Research Agent\\Program.cs",
+              "ToolTip": "C:\\Users\\PITA\\Downloads\\Compulsory-Assignment-2-main\\Compulsory-Assignment-2-main\\AI Research Agent\\Program.cs",
+              "RelativeToolTip": "AI Research Agent\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T10:15:53.382Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
