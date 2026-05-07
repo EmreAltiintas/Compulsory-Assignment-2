@@ -16,16 +16,37 @@ namespace AI_Research_Agent
 
         public async Task<string> Run(string userQuery, Constraints constraints = null)
         {
-            var papers = await _tool.Search(userQuery);
+            var papers = await _tool.Search(userQuery, constraints);
 
             if (papers == null || !papers.Any())
                 return "No papers found";
+
+            // Apply constraint filters then send the top 15 by citation count for the agent to rank
+            var filtered = papers.AsEnumerable();
+
+            if (constraints != null)
+            {
+                if (constraints.MinYear.HasValue)
+                    filtered = filtered.Where(p => p.Year >= constraints.MinYear.Value);
+                if (constraints.MaxYear.HasValue)
+                    filtered = filtered.Where(p => p.Year <= constraints.MaxYear.Value);
+                if (constraints.MinCitations.HasValue)
+                    filtered = filtered.Where(p => p.Citations >= constraints.MinCitations.Value);
+            }
+
+            var topPapers = filtered
+                .OrderByDescending(p => p.Citations)
+                .Take(15)
+                .ToList();
+
+            if (!topPapers.Any())
+                return "No papers found matching the given constraints";
 
             var payload = new
             {
                 query = userQuery,
                 constraints = constraints,
-                papers = papers.Select(p => new
+                papers = topPapers.Select(p => new
                 {
                     title = p.Title,
                     year = p.Year,

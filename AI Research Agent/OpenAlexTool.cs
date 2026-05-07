@@ -7,10 +7,25 @@ namespace AI_Research_Agent
         private readonly HttpClient _http = new();
 
         // Query the OpenAlex API and return a list of matching academic papers
-        public async Task<List<Paper>> Search(string query)
+        public async Task<List<Paper>> Search(string query, Constraints constraints = null)
         {
             var encoded = Uri.EscapeDataString(query);
             var url = $"https://api.openalex.org/works?search={encoded}&per-page=50";
+
+            // Push year/citation constraints into the API query so only relevant papers are fetched
+            var filters = new List<string>();
+            if (constraints?.MinYear.HasValue == true && constraints?.MaxYear.HasValue == true)
+                filters.Add($"publication_year:{constraints.MinYear.Value}-{constraints.MaxYear.Value}");
+            else if (constraints?.MinYear.HasValue == true)
+                filters.Add($"publication_year:>{constraints.MinYear.Value - 1}");
+            else if (constraints?.MaxYear.HasValue == true)
+                filters.Add($"publication_year:<{constraints.MaxYear.Value + 1}");
+
+            if (constraints?.MinCitations.HasValue == true)
+                filters.Add($"cited_by_count:>{constraints.MinCitations.Value - 1}");
+
+            if (filters.Count > 0)
+                url += "&filter=" + string.Join(",", filters);
 
             var json = await _http.GetStringAsync(url);
             var obj = JObject.Parse(json);

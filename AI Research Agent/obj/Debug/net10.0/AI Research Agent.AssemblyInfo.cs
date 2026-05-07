@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AI Research Agent")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e482382c6b20b3c81e934dd574d08fd8fc845b1a")]
 [assembly: System.Reflection.AssemblyProductAttribute("AI Research Agent")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AI Research Agent")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
